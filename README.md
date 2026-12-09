@@ -5,6 +5,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=9000&pause=900&color=C0C0C0&center=true&width=1000&lines=You'll+be+safe+under+my+control+...;Welcome+...;Please+stay+I+won't+hurt+you.;Ah.+You're+here.;I+was+beginning+to+wonder+when+you'd+arrive.;Silence+is+wonderful,+isn't+it?+Poeple+tend+to+reveal+more+when+they+aren't+speaking.;Medicine+is+a+fascinating+discipline.+It+teaches+you+how+fragile+life+truly+is."" " />
 </p>
 
+ ![Github Views](https://views.igorkowalczyk.dev/api/badge/KXEPEC?label=PATIENTS&labelColor=00000&color=000000)
+
 [<img width="248" height="248" alt="image" src="https://github.com/user-attachments/assets/53c7415e-82d5-4472-86a8-93187ce140e8" />
 ](https://deathfollowsby.atabook.org)
 [<img width="248" height="248" alt="image" src="https://github.com/user-attachments/assets/5f2c3286-7ce0-46aa-abb4-42a909f677e8" />
