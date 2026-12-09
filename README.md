@@ -19,4 +19,6 @@
 ](https://guns.lol/4sakenveil)
 
 
-<a href="https://github.com/ChimoryX" target="_blank"> Jeff.<a/> </details>
+<details><summary>$\color{#C0C0C0}{\textsf{My dearest patient.}}$</summary>
+<a href="https://github.com/ChimoryX" target="_blank">Jeff.<a/> </details>
+
