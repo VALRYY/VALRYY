@@ -9,13 +9,13 @@
 
  ![Github Views](https://views.igorkowalczyk.dev/api/badge/KXEPEC?label=PATIENTS&labelColor=00000&color=000000)
 
-[<img width="248" height="248" alt="image" src="https://github.com/user-attachments/assets/53c7415e-82d5-4472-86a8-93187ce140e8" />
+[<img width="238" height="238" alt="image" src="https://github.com/user-attachments/assets/53c7415e-82d5-4472-86a8-93187ce140e8" />
 ](https://deathfollowsby.atabook.org)
-[<img width="248" height="248" alt="image" src="https://github.com/user-attachments/assets/5f2c3286-7ce0-46aa-abb4-42a909f677e8" />
+[<img width="238" height="238" alt="image" src="https://github.com/user-attachments/assets/5f2c3286-7ce0-46aa-abb4-42a909f677e8" />
 ](https://www.patreon.com/cw/VALERYYYY) 
-[<img width="248" height="248" alt="image" src="https://github.com/user-attachments/assets/d156d2cd-fb6c-442c-be0d-d3de6fd9adcb" />
+[<img width="238" height="238" alt="image" src="https://github.com/user-attachments/assets/d156d2cd-fb6c-442c-be0d-d3de6fd9adcb" />
 ](https://vlry.straw.page) 
-[<img width="248" height="248" alt="image" src="https://github.com/user-attachments/assets/806d3cc4-596a-4f21-bf48-6b315b3f887c" />
+[<img width="238" height="238" alt="image" src="https://github.com/user-attachments/assets/806d3cc4-596a-4f21-bf48-6b315b3f887c" />
 ](https://guns.lol/4sakenveil)
 
 
