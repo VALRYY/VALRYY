@@ -13,3 +13,6 @@
 ](https://vlry.straw.page) 
 [<img width="248" height="248" alt="image" src="https://github.com/user-attachments/assets/806d3cc4-596a-4f21-bf48-6b315b3f887c" />
 ](https://guns.lol/4sakenveil)
+
+
+<a href="https://github.com/ChimoryX" target="_blank"> Jeff.<a/> </details>
