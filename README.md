@@ -8,6 +8,12 @@
 </p>
 
  ![Github Views](https://views.igorkowalczyk.dev/api/badge/KXEPEC?label=PATIENTS&labelColor=00000&color=000000)
+ 
+ <p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=155c5zu7o4nk3yhz3bwr7dmj5&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=155c5zu7o4nk3yhz3bwr7dmj5&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=616161&bar_color_cover=false">
+  </a>
+</p>
 
 [<img width="148" height="148" alt="image" src="https://github.com/user-attachments/assets/6d668093-f464-4caf-ba7f-db2b3afdc92e" />](https://deathfollowsby.atabook.org)
 [<img width="148" height="148" alt="image" src="https://github.com/user-attachments/assets/a611873d-b4bc-43a6-be15-548b2e292e03" />](https://www.patreon.com/cw/VALERYYYY)
